@@ -49,6 +49,7 @@ Pour SSH, le même segment TCP SYN (port 34640 vers 22) est retrouvé sur les de
 - Lire une table de routage et comprendre le rôle d'une passerelle.
 - Activer le routage IPv4 sous Linux.
 - Vérifier avec Wireshark que les adresses IP sont conservées, que les adresses MAC changent et que le TTL diminue à chaque routeur.
+- Distinguer les cartes réseau NAT et Host-Only de VMware et les associer aux interfaces Linux grâce à leurs adresses MAC.
 
 ## Outils
 Debian, VMware Workstation, Wireshark, SSH
